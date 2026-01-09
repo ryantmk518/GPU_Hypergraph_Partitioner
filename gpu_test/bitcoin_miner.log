@@ -1,0 +1,32 @@
+file name = ./benchmarks/Titan23_benchmark/bitcoin_miner.hgr
+[initpart] BFS init part with half_node_count 544642
+[initpart] BFS init part starting at node 1014752
+int seed 0 cut = 536061
+[initpart] updated to seed 0 cost 536061
+[initpart] BFS init part with half_node_count 544642
+[initpart] BFS init part starting at node 312949
+int seed 1 cut = 536058
+[initpart] updated to seed 1 cost 536058
+[initpart] BFS init part with half_node_count 544642
+[initpart] BFS init part starting at node 104652
+int seed 2 cut = 536060
+[initpart] BFS init part with half_node_count 544642
+[initpart] BFS init part starting at node 823422
+int seed 3 cut = 536055
+[initpart] updated to seed 3 cost 536055
+biggest nodes = 1089284
+gains computation took 768.325 milliseconds
+lvec pushing took 0.543049 milliseconds
+lmin = 78057
+sorting took 32.3081 milliseconds
+partition swapping took 0.29846 milliseconds
+gpu took 856.899 milliseconds
+gpu cut = 520466
+gains_cpu computation took 286.74 milliseconds
+lvec_cpu computation took 48.9867 milliseconds
+sort_cpu computation took 223.579 milliseconds
+l_min = 78057
+partition_swap_cpu computation took 2.07615 milliseconds
+cpu took 561.798 milliseconds
+cpu cut = 413170
+cpu took 4292.48

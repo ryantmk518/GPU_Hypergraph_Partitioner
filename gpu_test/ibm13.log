@@ -1,0 +1,32 @@
+file name = ./benchmarks/ispd/ibm13.hgr
+[initpart] BFS init part with half_node_count 42099
+[initpart] BFS init part starting at node 69238
+int seed 0 cut = 23243
+[initpart] updated to seed 0 cost 23243
+[initpart] BFS init part with half_node_count 42099
+[initpart] BFS init part starting at node 14717
+int seed 1 cut = 23928
+[initpart] BFS init part with half_node_count 42099
+[initpart] BFS init part starting at node 82287
+int seed 2 cut = 22362
+[initpart] updated to seed 2 cost 22362
+[initpart] BFS init part with half_node_count 42099
+[initpart] BFS init part starting at node 3882
+int seed 3 cut = 21763
+[initpart] updated to seed 3 cost 21763
+biggest nodes = 84199
+gains computation took 5.86444 milliseconds
+lvec pushing took 0.179597 milliseconds
+lmin = 4334
+sorting took 29.2921 milliseconds
+partition swapping took 0.256591 milliseconds
+gpu took 74.8924 milliseconds
+gpu cut = 16651
+gains_cpu computation took 9.62148 milliseconds
+lvec_cpu computation took 1.61347 milliseconds
+sort_cpu computation took 3.73473 milliseconds
+l_min = 4334
+partition_swap_cpu computation took 0.083346 milliseconds
+cpu took 15.2318 milliseconds
+cpu cut = 15117
+cpu took 1005.53

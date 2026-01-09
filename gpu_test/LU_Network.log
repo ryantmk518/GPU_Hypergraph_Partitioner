@@ -1,0 +1,30 @@
+file name = ./benchmarks/Titan23_benchmark/LU_Network.hgr
+[initpart] BFS init part with half_node_count 317728
+[initpart] BFS init part starting at node 229740
+int seed 0 cut = 263672
+[initpart] updated to seed 0 cost 263672
+[initpart] BFS init part with half_node_count 317728
+[initpart] BFS init part starting at node 380837
+int seed 1 cut = 263672
+[initpart] BFS init part with half_node_count 317728
+[initpart] BFS init part starting at node 530472
+int seed 2 cut = 263802
+[initpart] BFS init part with half_node_count 317728
+[initpart] BFS init part starting at node 491754
+int seed 3 cut = 263674
+biggest nodes = 635456
+gains computation took 473.952 milliseconds
+lvec pushing took 0.390091 milliseconds
+lmin = 75995
+sorting took 31.6421 milliseconds
+partition swapping took 0.112421 milliseconds
+gpu took 563.138 milliseconds
+gpu cut = 234113
+gains_cpu computation took 136.901 milliseconds
+lvec_cpu computation took 28.717 milliseconds
+sort_cpu computation took 99.5544 milliseconds
+l_min = 75995
+partition_swap_cpu computation took 1.71274 milliseconds
+cpu took 267.208 milliseconds
+cpu cut = 178879
+cpu took 2821.66

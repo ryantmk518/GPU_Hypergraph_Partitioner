@@ -1,0 +1,1 @@
+gcc -o build/fm_cpu src/fm/fm.cpp src/fm/fm_utils.cpp src/graph/graph.cpp -O0 -g -I src/

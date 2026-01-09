@@ -1,0 +1,31 @@
+file name = ./benchmarks/h100n100test_instance.hgr
+[initpart] BFS init part with half_node_count 50
+[initpart] BFS init part starting at node 44
+int seed 0 cut = 87
+[initpart] updated to seed 0 cost 87
+[initpart] BFS init part with half_node_count 50
+[initpart] BFS init part starting at node 45
+int seed 1 cut = 84
+[initpart] updated to seed 1 cost 84
+[initpart] BFS init part with half_node_count 50
+[initpart] BFS init part starting at node 48
+int seed 2 cut = 88
+[initpart] BFS init part with half_node_count 50
+[initpart] BFS init part starting at node 86
+int seed 3 cut = 88
+biggest nodes = 100
+gains computation took 4.29113 milliseconds
+lvec pushing took 0.148498 milliseconds
+lmin = 7
+sorting took 21.9478 milliseconds
+partition swapping took 0.216216 milliseconds
+gpu took 62.6165 milliseconds
+gpu cut = 82
+gains_cpu computation took 0.032732 milliseconds
+lvec_cpu computation took 0.009528 milliseconds
+sort_cpu computation took 0.009417 milliseconds
+l_min = 7
+partition_swap_cpu computation took 0.000391 milliseconds
+cpu took 0.082765 milliseconds
+cpu cut = 78
+cpu took 786.384

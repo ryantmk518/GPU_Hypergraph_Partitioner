@@ -1,0 +1,31 @@
+file name = ./benchmarks/gatech.hgr
+[initpart] BFS init part with half_node_count 4
+[initpart] BFS init part starting at node 4
+int seed 0 cut = 4
+[initpart] updated to seed 0 cost 4
+[initpart] BFS init part with half_node_count 4
+[initpart] BFS init part starting at node 5
+int seed 1 cut = 4
+[initpart] BFS init part with half_node_count 4
+[initpart] BFS init part starting at node 0
+int seed 2 cut = 3
+[initpart] updated to seed 2 cost 3
+[initpart] BFS init part with half_node_count 4
+[initpart] BFS init part starting at node 2
+int seed 3 cut = 3
+biggest nodes = 8
+gains computation took 4.33186 milliseconds
+lvec pushing took 0.102462 milliseconds
+lmin = 2
+sorting took 29.1553 milliseconds
+partition swapping took 0.149851 milliseconds
+gpu took 86.2012 milliseconds
+gpu cut = 6
+gains_cpu computation took 0.003116 milliseconds
+lvec_cpu computation took 0.003427 milliseconds
+sort_cpu computation took 0.001663 milliseconds
+l_min = 2
+partition_swap_cpu computation took 0.00016 milliseconds
+cpu took 0.038011 milliseconds
+cpu cut = 6
+cpu took 1023.53

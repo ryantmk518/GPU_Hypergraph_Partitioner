@@ -1,0 +1,30 @@
+file name = ./benchmarks/ispd/ibm08.hgr
+[initpart] BFS init part with half_node_count 25654
+[initpart] BFS init part starting at node 584
+int seed 0 cut = 13126
+[initpart] updated to seed 0 cost 13126
+[initpart] BFS init part with half_node_count 25654
+[initpart] BFS init part starting at node 1273
+int seed 1 cut = 15079
+[initpart] BFS init part with half_node_count 25654
+[initpart] BFS init part starting at node 10584
+int seed 2 cut = 13834
+[initpart] BFS init part with half_node_count 25654
+[initpart] BFS init part starting at node 6232
+int seed 3 cut = 13441
+biggest nodes = 51309
+gains computation took 6.37811 milliseconds
+lvec pushing took 0.138309 milliseconds
+lmin = 2949
+sorting took 32.4266 milliseconds
+partition swapping took 0.177423 milliseconds
+gpu took 88.2409 milliseconds
+gpu cut = 11845
+gains_cpu computation took 5.36492 milliseconds
+lvec_cpu computation took 1.05602 milliseconds
+sort_cpu computation took 2.68042 milliseconds
+l_min = 2949
+partition_swap_cpu computation took 0.056436 milliseconds
+cpu took 9.31989 milliseconds
+cpu cut = 9969
+cpu took 959.751

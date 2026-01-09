@@ -1,0 +1,31 @@
+file name = ./benchmarks/h1034n2341khp.hgr
+[initpart] BFS init part with half_node_count 1170
+[initpart] BFS init part starting at node 1872
+int seed 0 cut = 574
+[initpart] updated to seed 0 cost 574
+[initpart] BFS init part with half_node_count 1170
+[initpart] BFS init part starting at node 1427
+int seed 1 cut = 488
+[initpart] updated to seed 1 cost 488
+[initpart] BFS init part with half_node_count 1170
+[initpart] BFS init part starting at node 1561
+int seed 2 cut = 489
+[initpart] BFS init part with half_node_count 1170
+[initpart] BFS init part starting at node 1233
+int seed 3 cut = 488
+biggest nodes = 2341
+gains computation took 6.92164 milliseconds
+lvec pushing took 0.159339 milliseconds
+lmin = 98
+sorting took 29.6923 milliseconds
+partition swapping took 0.296206 milliseconds
+gpu took 92.9431 milliseconds
+gpu cut = 307
+gains_cpu computation took 0.16506 milliseconds
+lvec_cpu computation took 0.087694 milliseconds
+sort_cpu computation took 0.238718 milliseconds
+l_min = 98
+partition_swap_cpu computation took 0.002164 milliseconds
+cpu took 0.605095 milliseconds
+cpu cut = 314
+cpu took 880.847

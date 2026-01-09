@@ -1,0 +1,31 @@
+file name = ./benchmarks/Titan23_benchmark/gsm_switch.hgr
+[initpart] BFS init part with half_node_count 246630
+[initpart] BFS init part starting at node 339764
+int seed 0 cut = 256115
+[initpart] updated to seed 0 cost 256115
+[initpart] BFS init part with half_node_count 246630
+[initpart] BFS init part starting at node 68785
+int seed 1 cut = 256084
+[initpart] updated to seed 1 cost 256084
+[initpart] BFS init part with half_node_count 246630
+[initpart] BFS init part starting at node 168888
+int seed 2 cut = 263694
+[initpart] BFS init part with half_node_count 246630
+[initpart] BFS init part starting at node 477286
+int seed 3 cut = 256116
+biggest nodes = 493260
+gains computation took 353.768 milliseconds
+lvec pushing took 0.401263 milliseconds
+lmin = 69689
+sorting took 33.4343 milliseconds
+partition swapping took 0.105979 milliseconds
+gpu took 448.316 milliseconds
+gpu cut = 240544
+gains_cpu computation took 72.2533 milliseconds
+lvec_cpu computation took 25.8601 milliseconds
+sort_cpu computation took 130.033 milliseconds
+l_min = 69689
+partition_swap_cpu computation took 1.5132 milliseconds
+cpu took 230.054 milliseconds
+cpu cut = 153391
+cpu took 2300.59

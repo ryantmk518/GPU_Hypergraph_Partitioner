@@ -1,0 +1,32 @@
+file name = ./benchmarks/h10581n10581khp.hgr
+[initpart] BFS init part with half_node_count 5290
+[initpart] BFS init part starting at node 6674
+int seed 0 cut = 5859
+[initpart] updated to seed 0 cost 5859
+[initpart] BFS init part with half_node_count 5290
+[initpart] BFS init part starting at node 7651
+int seed 1 cut = 5838
+[initpart] updated to seed 1 cost 5838
+[initpart] BFS init part with half_node_count 5290
+[initpart] BFS init part starting at node 792
+int seed 2 cut = 1817
+[initpart] updated to seed 2 cost 1817
+[initpart] BFS init part with half_node_count 5290
+[initpart] BFS init part starting at node 1330
+int seed 3 cut = 1817
+biggest nodes = 10581
+gains computation took 70.4229 milliseconds
+lvec pushing took 0.31474 milliseconds
+lmin = 15
+sorting took 31.7239 milliseconds
+partition swapping took 0.175519 milliseconds
+gpu took 158.867 milliseconds
+gpu cut = 1817
+gains_cpu computation took 11.4399 milliseconds
+lvec_cpu computation took 0.152937 milliseconds
+sort_cpu computation took 0.404689 milliseconds
+l_min = 15
+partition_swap_cpu computation took 0.000551 milliseconds
+cpu took 12.1641 milliseconds
+cpu cut = 1811
+cpu took 1058.64

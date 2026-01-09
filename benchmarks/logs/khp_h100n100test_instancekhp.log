@@ -1,0 +1,114 @@
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ 
++                    _  __     _   _       ____                               + 
++                   | |/ /__ _| | | |_   _|  _ \ __ _ _ __                    + 
++                   | ' // _` | |_| | | | | |_) / _` | '__|                   + 
++                   | . \ (_| |  _  | |_| |  __/ (_| | |                      + 
++                   |_|\_\__,_|_| |_|\__, |_|   \__,_|_|                      + 
++                                    |___/                                    + 
++                 Karlsruhe Hypergraph Partitioning Framework                 + 
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ 
+*******************************************************************************
+*                            Partitioning Context                             *
+*******************************************************************************
+Partitioning Parameters:
+  Hypergraph:                         /u/bnguyen8/final_ece508_hypart/benchmarks/h100n100test_instance.hgr
+  Partition File:                     /u/bnguyen8/final_ece508_hypart/benchmarks/h100n100test_instance.hgr.part2.epsilon0.03.seed-1.KaHyPar
+  Mode:                               recursive
+  Objective:                          cut
+  k:                                  2
+  epsilon:                            0.03
+  seed:                               -1
+  # V-cycles:                         0
+  time limit:                         -1s
+  hyperedge size ignore threshold:    4294967295
+  hyperedge size removal threshold:   50000
+  use individual block weights:       false
+  L_opt:                              50
+  L_max:                              51
+-------------------------------------------------------------------------------
+Preprocessing Parameters:
+  enable deduplication:               false
+  enable min hash sparsifier:         true
+  enable community detection:         true
+-------------------------------------------------------------------------------
+MinHash Sparsifier Parameters:
+  max hyperedge size:                 1200
+  max cluster size:                   10
+  min cluster size:                   2
+  number of hash functions:           5
+  number of combined hash functions:  100
+  active at median net size >=:       28
+  sparsifier is active:               false
+-------------------------------------------------------------------------------
+Community Detection Parameters:
+  use community detection in IP:      false
+  maximum louvain-pass iterations:    100
+  minimum quality improvement:        0.0001
+  graph edge weight:                  uniform
+  reuse community structure:          false
+  large HE threshold:                 1000
+-------------------------------------------------------------------------------
+Coarsening Parameters:
+  Algorithm:                          heavy_lazy
+  max-allowed-weight-multiplier:      3.25
+  contraction-limit-multiplier:       160
+  hypernode weight fraction:          0.0101563
+  max. allowed hypernode weight:      2
+  contraction limit:                  320
+  Rating Parameters:
+    Rating Function:                  heavy_edge
+    Use Community Structure:          true
+    Heavy Node Penalty:               multiplicative
+    Acceptance Policy:                best
+    Partition Policy:                 normal
+    Fixed Vertex Acceptance Policy:   free_vertex_only
+-------------------------------------------------------------------------------
+Initial Partitioning Parameters:
+  # IP trials:                        20
+  Mode:                               direct
+  Technique:                          flat
+  Algorithm:                          pool
+  Bin Packing algorithm:              worst_fit
+    early restart on infeasible:      true
+    late restart on infeasible:       true
+-------------------------------------------------------------------------------
+Local Search Parameters:
+  Algorithm:                          twoway_fm_hyperflow_cutter
+  iterations per level:               2147483647
+  stopping rule:                      adaptive_opt
+  adaptive stopping alpha:            1
+  Flow Refinement Parameters:
+    execution policy:                 exponential
+-------------------------------------------------------------------------------
+ 
+******************************************************************************** 
+*                             Partitioning Result                              * 
+******************************************************************************** 
+Objectives: 
+Hyperedge Cut  (minimize) = 64 
+SOED           (minimize) = 128 
+(k-1)          (minimize) = 64 
+Absorption     (maximize) = 93.821 
+Imbalance                 = 0 
+
+Partition sizes and weights:  
+|part 0 | = 50  w( 0 ) = 50 
+|part 1 | = 50  w( 1 ) = 50 
+
+Timings: 
+Partition time                     = 0.0289523 s 
+  + Input Validation               = 5.059e-06 s 
+  + Preprocessing                  = 0.000710058 s 
+    | min hash sparsifier          = 0 s 
+    | community detection          = 0.000710058 s 
+  + Coarsening                     = 0.000214982 s 
+        | bisection 1 ( 0 , 1 )        = 0.000214982 s 
+  + Initial Partitioning           = 0.0267718 s 
+        | bisection 1 ( 0 , 1 )        = 0.0267718 s 
+  + Local Search                   = 1.4177e-05 s 
+           | flow refinement       = 0  s 
+        | bisection 1 ( 0 , 1 )        = 1.4177e-05 s 
+  + Postprocessing                 = 0 s 
+    | undo sparsifier              = 0 s 
+ 
+ 
